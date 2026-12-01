@@ -6,16 +6,17 @@ Writes one line -- the funniest excuse for skipping a meeting -- to
 requires. The line is fixed: no randomness, no clock, no network, so
 every run produces byte-identical output.
 
-Entry (118 characters):
-    I have to skip the meeting -- my houseplant just filed for
-    emancipation, and I need to be home for the custody hearing.
+Entry (129 characters):
+    I have a conflict -- my dentist, my landlord, and my own sense of
+    dread all booked the same hour, and dread refuses to reschedule.
 """
 
 import os
 
 LINE = (
-    "I have to skip the meeting \u2014 my houseplant just filed for "
-    "emancipation, and I need to be home for the custody hearing."
+    "I have a conflict \u2014 my dentist, my landlord, and my own "
+    "sense of dread all booked the same hour, and dread refuses to "
+    "reschedule."
 )
 
 
